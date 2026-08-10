@@ -73,4 +73,3 @@ python sumMatriz.py
 ## 👨‍💻 Autor
 
 Desenvolvido por **Arthur Teixeira**
-🔗 GitHub: [https://github.com/ArthurTeix](https://github.com/ArthurTeix)
